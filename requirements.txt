@@ -1,0 +1,7 @@
+streamlit>=1.50
+pandas
+# GANTI 1.6.1 dengan versi scikit-learn yang tercetak di Cell 1 notebook 02_model (harus sama persis)
+scikit-learn==1.6.1
+joblib
+folium
+streamlit-folium
